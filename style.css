@@ -1,0 +1,81 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    scroll-behavior: smooth;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: transparent;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+/* Scroll effect */
+#navbar.scrolled {
+    background: #1a1a2e;
+}
+
+/* Logo */
+.logo {
+    font-size: 20px;
+}
+
+/* Nav links */
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+/* Link style */
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+    color: yellow;
+}
+
+/* Sections */
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-top: 80px;
+}
+
+/* Different backgrounds */
+#home {
+    background: linear-gradient(to right, #6a11cb, #2575fc);
+}
+
+#about {
+    background: #6a11cb;
+}
+
+#contact {
+    background: #2575fc;
+}
